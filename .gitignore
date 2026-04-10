@@ -1,0 +1,5 @@
+node_modules/
+uploads/docs/*
+uploads/creative/*
+!uploads/docs/.gitkeep
+!uploads/creative/.gitkeep

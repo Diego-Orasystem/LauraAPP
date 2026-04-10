@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>App de Estudio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="card login-card" id="login-card">
+        <p class="badge">Acceso privado</p>
+        <h1>Bienvenida</h1>
+        <p class="subtitle">
+          Login simple para comenzar. Usuarios habilitados: Diego (Admin) y Laura Valentina
+          (Usuario).
+        </p>
+        <form id="login-form" class="form-row">
+          <input
+            type="text"
+            id="login-user"
+            placeholder="Usuario"
+            autocomplete="off"
+            required
+          />
+          <input type="password" id="login-pass" placeholder="Clave" required />
+          <button type="submit">Entrar</button>
+        </form>
+        <p id="login-message" class="message"></p>
+      </section>
+
+      <section class="app-shell hidden" id="app-shell">
+        <header class="hero card">
+          <div class="hero-top">
+            <div>
+              <p class="badge">Proyecto para Laura Valentina</p>
+              <h1>Espacio de Estudio</h1>
+              <p id="welcome-line" class="subtitle"></p>
+            </div>
+            <div class="user-chip-wrap">
+              <span id="role-badge" class="role-badge"></span>
+              <button id="logout-btn" class="ghost-btn" type="button">Salir</button>
+            </div>
+          </div>
+          <p class="quote">"Cada avance tuyo me enamora mas."</p>
+        </header>
+
+        <section class="card love-wall" id="love-wall">
+          <div class="section-head">
+            <h2>Mensajitos Para Laura</h2>
+            <p>Recordatorios diarios de lo especial que eres para tu novio.</p>
+          </div>
+          <p id="love-rotator" class="love-rotator"></p>
+          <div class="love-actions">
+            <button id="next-love-msg" type="button">Otro mensajito</button>
+            <button id="surprise-love-btn" type="button" class="ghost-btn">Sorpresa</button>
+          </div>
+          <p id="love-surprise" class="love-surprise hidden"></p>
+        </section>
+
+        <section class="card reunion-card" id="reunion-card">
+          <div class="section-head">
+            <h2>Cuenta Regresiva Reencuentro</h2>
+            <p>Nos volvemos a ver en Bogota el 24 de julio.</p>
+          </div>
+          <div class="count-grid">
+            <article><strong id="count-days">0</strong><small>Dias</small></article>
+            <article><strong id="count-hours">0</strong><small>Horas</small></article>
+            <article><strong id="count-mins">0</strong><small>Minutos</small></article>
+            <article><strong id="count-secs">0</strong><small>Segundos</small></article>
+          </div>
+          <p id="countdown-note" class="subtitle"></p>
+        </section>
+
+        <section class="card weekly-card" id="weekly-card">
+          <div class="section-head">
+            <h2>Cuenta Regresiva Semanal</h2>
+            <p>Hora de Bogota para mantener ritmo con tesis y clases.</p>
+          </div>
+          <div class="weekly-grid">
+            <article class="weekly-item">
+              <strong>Avances de tesis</strong>
+              <small>Todos los viernes, 7:00 AM</small>
+              <p id="thesis-countdown" class="weekly-count">--</p>
+            </article>
+            <article class="weekly-item">
+              <strong>Clase con Darwin</strong>
+              <small>Todos los martes, 7:00 AM</small>
+              <p id="darwin-countdown" class="weekly-count">--</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="card focus-card" id="focus-card">
+          <div class="section-head">
+            <h2>Antes De Estudiar (30s)</h2>
+            <p>Mini pausa para respirar, centrarte y recordar que eres increible.</p>
+          </div>
+          <div class="focus-wrap">
+            <div id="breath-circle" class="breath-circle">30</div>
+            <div>
+              <p id="focus-status" class="subtitle">Lista para empezar. Cuando quieras, le damos.</p>
+              <button id="start-focus-btn" type="button">Iniciar respiracion</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="card achievements-card" id="achievements-card">
+          <div class="section-head">
+            <h2>Secretos Desbloqueados</h2>
+            <p>Algunos secretos solo se revelan cuando avanzas.</p>
+          </div>
+          <div id="achievements-list" class="achievements-list"></div>
+        </section>
+
+        <section class="card tuesday-card hidden" id="tuesday-card">
+          <div class="section-head">
+            <h2>Modo Martes Con Darwin</h2>
+            <p>Relacion amor-odio academica activada.</p>
+          </div>
+          <p id="tuesday-text" class="love-rotator"></p>
+        </section>
+
+        <section class="card friday-card hidden" id="friday-card">
+          <div class="section-head">
+            <h2>Mensaje Secreto Del Viernes</h2>
+            <p>Solo aparece en viernes (hora de Bogota).</p>
+          </div>
+          <p id="friday-secret-text" class="love-rotator"></p>
+        </section>
+
+        <section id="admin-panel" class="card hidden">
+          <div class="section-head">
+            <h2>Panel Admin</h2>
+            <p>Vista rapida para Diego</p>
+          </div>
+          <div class="admin-stats">
+            <article>
+              <strong id="admin-doc-count">0</strong>
+              <small>Documentos analizados</small>
+            </article>
+            <article>
+              <strong id="admin-creative-count">0</strong>
+              <small>Imagenes creativas</small>
+            </article>
+            <article>
+              <strong id="admin-last-score">-</strong>
+              <small>Ultimo puntaje APA</small>
+            </article>
+          </div>
+        </section>
+
+        <section class="card" id="module-docs">
+          <div class="section-head">
+            <h2>1) Validador APA</h2>
+            <p>Formatos: PDF, DOCX, TXT, MD (max 20 MB)</p>
+          </div>
+
+          <form id="doc-form" class="form-row">
+            <input type="file" id="doc-file" name="file" accept=".pdf,.docx,.txt,.md" required />
+            <button type="submit">Analizar documento</button>
+          </form>
+
+          <p id="doc-message" class="message"></p>
+          <div id="latest-report" class="report hidden"></div>
+          <div id="documents-list" class="list"></div>
+        </section>
+
+        <section class="card" id="module-creative">
+          <div class="section-head">
+            <h2>2) Galeria creativa</h2>
+            <p>Sube fotos y moodboard para decorar la app (max 10 MB)</p>
+          </div>
+
+          <form id="creative-form" class="form-row">
+            <input type="file" id="creative-file" name="file" accept="image/*" required />
+            <input
+              type="text"
+              id="creative-caption"
+              name="caption"
+              maxlength="80"
+              placeholder="Ej: Portada inspiracion para tesis"
+            />
+            <button type="submit">Guardar imagen</button>
+          </form>
+
+          <p id="creative-message" class="message"></p>
+          <div id="creative-grid" class="creative-grid"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

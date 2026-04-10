@@ -1,0 +1,19 @@
+{
+  "name": "laurapaper-html",
+  "version": "1.0.0",
+  "description": "App de revision APA con humor, frontend HTML puro.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2",
+    "mammoth": "^1.11.0",
+    "multer": "^2.0.2",
+    "pdf-parse": "^1.1.1"
+  }
+}

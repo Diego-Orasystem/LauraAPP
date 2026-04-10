@@ -1,0 +1,61 @@
+[
+  {
+    "id": "e499ea8e-cc9c-4166-86d9-711e0a9aac2e",
+    "originalName": "tmp-apa-test.txt",
+    "storedName": "1775804362399-tmp-apa-test.txt",
+    "mimeType": "text/plain",
+    "size": 229,
+    "createdAt": "2026-04-10T06:59:22.408Z",
+    "report": {
+      "score": 100,
+      "summary": "Muy bien. Base APA solida y ajustes menores.",
+      "citationCount": 1,
+      "referenceCount": 2,
+      "issues": []
+    }
+  },
+  {
+    "id": "15da58e6-8312-4f62-bdb7-07fe7ed9cab8",
+    "originalName": "sample-pdf-1mb.pdf",
+    "storedName": "1775804562991-sample-pdf-1mb.pdf",
+    "mimeType": "application/pdf",
+    "size": 1048576,
+    "createdAt": "2026-04-10T07:02:43.490Z",
+    "report": {
+      "score": 26,
+      "summary": "Se recomienda una revision profunda para cumplir APA con confianza.",
+      "citationCount": 0,
+      "referenceCount": 0,
+      "issues": [
+        {
+          "id": "31a6f293-64c0-4303-8c20-50d7bd6153ff",
+          "severity": "high",
+          "title": "Portada o encabezado poco claro",
+          "detail": "No se detectaron señales fuertes de portada o titulo al inicio.",
+          "suggestion": "Agrega titulo, institucion, autora y fecha en las primeras lineas."
+        },
+        {
+          "id": "98d937f7-bd65-4e55-ac7a-7dec576a1151",
+          "severity": "high",
+          "title": "No se detectaron citas en texto estilo APA",
+          "detail": "No encontramos citas tipo (Autor, 2024).",
+          "suggestion": "Incluye citas en texto con apellido y año."
+        },
+        {
+          "id": "35e8c3e1-d193-496c-bac5-c7f9ac025719",
+          "severity": "high",
+          "title": "Falta seccion de referencias",
+          "detail": "No aparece un encabezado claro de Referencias.",
+          "suggestion": "Agrega al final la seccion 'Referencias'."
+        },
+        {
+          "id": "d70ae8e3-b179-4b24-8535-af7a23e58a9e",
+          "severity": "medium",
+          "title": "Pocas referencias reconocibles",
+          "detail": "Se detectaron menos de 2 entradas con patron APA claro.",
+          "suggestion": "Usa formato: Apellido, A. A. (Año). Titulo. Fuente."
+        }
+      ]
+    }
+  }
+]
